@@ -365,11 +365,12 @@ We especially welcome contributions in these areas:
 
 - **GitHub Discussions:** For general questions
 - **GitHub Issues:** For specific problems
-- **Email:** [maintainer email]
+- **Email:** maesonsfarms@gmail.com [be nice or ignored]
 
 ---
 
 ## Recognition
+ML is ZodiacDog
 
 Contributors will be:
 - Listed in CONTRIBUTORS.md

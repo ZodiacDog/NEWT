@@ -1,0 +1,22 @@
+# NEWT - Python Dependencies
+# Optional dependencies for enhanced functionality
+
+# === Core functionality works without any dependencies ===
+
+# HTTP requests - For Ollama integration (optional online mode)
+requests>=2.25.0
+
+# PDF processing - For reading PDF files
+pdfplumber>=0.5.28
+
+# Image processing - For handling image files
+Pillow>=8.0.0
+
+# === Development dependencies (not needed for users) ===
+# Uncomment if you're contributing to NEWT development
+
+# pytest>=6.2.0              # Testing framework
+# pytest-cov>=2.12.0         # Test coverage
+# black>=21.0                # Code formatting
+# flake8>=3.9.0              # Linting
+# mypy>=0.900                # Type checking

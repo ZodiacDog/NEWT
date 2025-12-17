@@ -336,7 +336,7 @@ NEWT remains free and open source under MIT license, ensuring:
 
 ### Current Team
 
-**ML (Founder & Lead Developer)**
+**ML aka ZodiacDog (Founder & Lead Developer)**
 - Created NEWT from vision to production
 - Deep expertise in AI, blockchain, multilingual systems
 - Track record of innovative technical solutions
@@ -543,11 +543,10 @@ Join our open source community. We need:
 
 ## Contact Information
 
-**Project Website:** [GitHub Repository URL]  
-**Email:** [Contact Email]  
-**GitHub:** [GitHub Profile]  
-**Twitter/X:** [Social Media Handle]  
-**Discord:** [Community Server]
+**Project Website:** https://github.com/ZodiacDog/NEWT
+**Email:** maesonsfarms@gmail.com (be nice or ignored)  
+**GitHub:** ZodiacDog  
+**Twitter/X:** https://x.com/McKnight_the_1  
 
 ---
 
@@ -582,3 +581,4 @@ Join our open source community. We need:
 **NEWT: Revolutionizing AI Companionship Through True Learning, Multilingual Fluency, and Privacy-First Design**
 
 *Building the future of human-AI interaction, one conversation at a time.* 🔥
+*The meaning of Life is to find it.* 🔥🔥🔥

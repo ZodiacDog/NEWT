@@ -583,4 +583,4 @@ Join our open source community. We need:
 **NEWT: Revolutionizing AI Companionship Through True Learning, Multilingual Fluency, and Privacy-First Design**
 
 *Building the future of human-AI interaction, one conversation at a time.* 🔥
-*The meaning of Life is to find it.* 🔥🔥🔥
+*The meaning of Life is to find it. -ML* 🔥🔥🔥

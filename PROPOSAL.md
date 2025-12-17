@@ -340,6 +340,8 @@ NEWT remains free and open source under MIT license, ensuring:
 - Created NEWT from vision to production
 - Deep expertise in AI, blockchain, multilingual systems
 - Track record of innovative technical solutions
+- As curious as the day he was born
+- Taking a love of all things Nerd towards the infinity of existence
 
 ### Seeking
 

@@ -1,22 +1,22 @@
 # NEWT 🔥
 
-**Revolutionary AI Companion That Truly Learns**
+**A local conversational companion (experimental)**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
-[![Version](https://img.shields.io/badge/version-2.0.0-orange.svg)](https://github.com/yourusername/newt/releases)
+[![Version](https://img.shields.io/badge/version-2.0.0-orange.svg)](https://github.com/ZodiacDog/NEWT/releases)
 
 > Not a chatbot. Not an assistant. A learning companion.
 
-NEWT is a revolutionary AI companion built on mathematical principles, featuring blockchain-verified memory, multilingual fluency, and true offline functionality. Every interaction helps it grow.
+NEWT is a local Python web app: a rule-and-template conversation engine, a SHA-256 hash chain that records events in a JSON file on disk, optional Ollama if you install it, and a small math evaluator (`eval` with empty builtins). It is not a trained model, not a distributed blockchain, and not post-quantum.
 
 ---
 
-## 🌟 What Makes NEWT Revolutionary
+## What this repository includes
 
 ### 1. **Truly Learns**
 - Every conversation adds to its knowledge
-- Blockchain-verified memory that never forgets
+- A local SHA-256 hash chain stored in `newt_memory.json` (tamper-evident on this machine, not a consensus network)
 - Concepts extracted and integrated in real-time
 - Growth tracked across all interactions
 
@@ -32,12 +32,8 @@ NEWT is a revolutionary AI companion built on mathematical principles, featuring
 - Optional online enhancement via Ollama
 - Your data stays on your machine
 
-### 4. **Mathematical Foundation**
-Built on the elegant identity:
-```
-a + a² + b = b² (where a + 1 = b)
-```
-This equation powers the blockchain verification and enables provably random generation with algebraic proof.
+### 4. **A documented algebraic identity**
+The project highlights the identity `a + a² + b = b²` when `b = a + 1`. That identity is true (and is checked in the test suite), but the hash chain is ordinary SHA-256 over JSON; the identity is not used as a proof system or a random-number generator in the code.
 
 ### 5. **Real Personality**
 - Asks follow-up questions
@@ -53,7 +49,7 @@ This equation powers the blockchain verification and enables provably random gen
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/newt.git
+git clone https://github.com/ZodiacDog/NEWT.git
 cd newt
 
 # Install optional dependencies (for file processing)
@@ -194,34 +190,33 @@ Toggle online mode in the Controls tab to enable AI-enhanced responses.
 ## 📂 Project Structure
 
 ```
-newt/
+NEWT/
 ├── NEWT_ENGAGING.py       # Main application
 ├── README.md              # This file
 ├── LICENSE                # MIT License
 ├── CONTRIBUTING.md        # Contribution guidelines
 ├── CHANGELOG.md           # Version history
-├── docs/                  # Documentation
-│   ├── ARCHITECTURE.md    # Technical design
-│   ├── API.md            # API reference
-│   └── DEVELOPMENT.md    # Development guide
-└── tests/                 # Test suite
-    └── test_newt.py      # Automated tests
+├── PROPOSAL.md            # Project proposal (claims updated in the 2026-11 audit)
+└── tests/
+    └── test_newt.py       # Tests of the behavior that actually ships
 ```
+
+The previously listed `docs/ARCHITECTURE.md`, `docs/API.md`, and
+`docs/DEVELOPMENT.md` are **not in this repository**.
 
 ---
 
 ## 🧪 Testing
 
-NEWT has been extensively tested:
-- ✅ 100% test pass rate (10/10 core tests)
-- ✅ 5 comprehensive test cycles
-- ✅ 50+ individual test cases
-- ✅ All 3 languages verified
-- ✅ Blockchain integrity confirmed
+The earlier “10/10 core tests / 50+ cases” claim referred to files that
+were **not in this repository**. The 2026-11 audit added
+`tests/test_newt.py`, which on 2026-11-23 (America/Chicago) ran **7 passed, 0 failed**
+(hash chain and tamper detection, math evaluation, name learning, an
+offline reply, the embedded HTML UI, and the documented algebraic identity).
 
 Run tests:
 ```bash
-python tests/test_newt.py
+python -m pytest -q
 ```
 
 ---
@@ -278,10 +273,10 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 - ✅ No internet needed
 
 ### Security Features
-- SHA-256 blockchain verification
-- Tamper-proof memory system
-- Post-quantum ready architecture
-- Safe mathematical evaluation
+- Local SHA-256 hash chain over memory events (not a blockchain network)
+- Tamper-evident stored chain (`BlockchainMemory.verify`)
+- Not post-quantum: hashes are SHA-256
+- Math uses `eval` on a character-filtered expression with `__builtins__` cleared; still treat it as a toy evaluator
 
 ---
 
@@ -332,7 +327,7 @@ Inspired by the vision of AI that truly learns and grows with you.
 Having trouble? Check out:
 1. [Documentation](docs/)
 2. [FAQ](docs/FAQ.md)
-3. [GitHub Issues](https://github.com/yourusername/newt/issues)
+3. [GitHub Issues](https://github.com/ZodiacDog/NEWT/issues)
 
 ---
 
@@ -344,12 +339,15 @@ If you find NEWT useful, please consider giving it a star! ⭐
 
 ## 📈 Stats
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/newt?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/newt?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/yourusername/newt?style=social)
+![GitHub stars](https://img.shields.io/github/stars/ZodiacDog/NEWT?style=social)
+![GitHub forks](https://img.shields.io/github/forks/ZodiacDog/NEWT?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/ZodiacDog/NEWT?style=social)
 
 ---
 
 **Made with 🔥 by ML**
 
 *NEWT - Not just AI. A companion that truly learns.*
+
+
+Contact: ML Innovations Research Lab (Michael L. McKnight), Pheba, Mississippi — ml.innovation.research.lab@gmail.com

@@ -25,7 +25,7 @@ We are committed to providing a welcoming and inspiring community for all. Pleas
 ### 🐛 Reporting Bugs
 
 Before submitting a bug report:
-1. Check the [existing issues](https://github.com/yourusername/newt/issues)
+1. Check the [existing issues](https://github.com/ZodiacDog/NEWT/issues)
 2. Ensure you're using the latest version
 3. Collect information about the bug
 
@@ -145,7 +145,7 @@ Documentation improvements are always welcome:
 
 ```bash
 # Fork and clone
-git clone https://github.com/yourusername/newt.git
+git clone https://github.com/ZodiacDog/NEWT.git
 cd newt
 
 # Create a branch
@@ -365,7 +365,7 @@ We especially welcome contributions in these areas:
 
 - **GitHub Discussions:** For general questions
 - **GitHub Issues:** For specific problems
-- **Email:** maesonsfarms@gmail.com [be nice or ignored]
+- **Email:** ml.innovation.research.lab@gmail.com [be nice or ignored]
 
 ---
 

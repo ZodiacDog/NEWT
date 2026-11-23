@@ -253,7 +253,7 @@ newt/
 
 3. **Push to GitHub**
    ```bash
-   git remote add origin https://github.com/yourusername/newt.git
+   git remote add origin https://github.com/ZodiacDog/NEWT.git
    git branch -M main
    git push -u origin main
    ```

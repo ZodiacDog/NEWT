@@ -17,7 +17,7 @@
 
 ### Project Status
 - **Version:** 2.0.0 (Production Ready)
-- **Test Coverage:** 100% (10/10 core features passing)
+- **Tests:** see `tests/test_newt.py` (added in the 2026-11 audit; the earlier 10/10 claim was not reproducible from this repo)
 - **License:** MIT (Open Source)
 - **Languages Supported:** 3 (English, 中文, Español)
 - **Active Development:** Yes
@@ -88,7 +88,7 @@
 - Based on elegant algebraic identity
 - Enables provably random generation
 - Verifiable computation
-- Post-quantum ready architecture
+- Hash chain uses SHA-256 (not post-quantum)
 
 ---
 
@@ -546,7 +546,7 @@ Join our open source community. We need:
 ## Contact Information
 
 **Project Website:** https://github.com/ZodiacDog/NEWT
-**Email:** maesonsfarms@gmail.com (be nice or ignored)  
+**Email:** ml.innovation.research.lab@gmail.com (be nice or ignored)  
 **GitHub:** ZodiacDog  
 **Twitter/X:** https://x.com/McKnight_the_1  
 

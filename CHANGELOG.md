@@ -1,5 +1,18 @@
 # Changelog
 
+## Unreleased (audit fixes, 2026-11)
+
+- Added a real `tests/test_newt.py` for the hash chain, math path, name
+  learning, offline replies, and the embedded HTML. The previous 10/10
+  claim pointed at files that were not in the repository.
+- Documentation now describes a local SHA-256 event chain, not a
+  blockchain network or a post-quantum design, and clone URLs point at
+  https://github.com/ZodiacDog/NEWT.
+
+Contributor: Korg (AI assistant, Grok Bot).
+
+# Changelog
+
 All notable changes to NEWT will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
@@ -181,10 +194,10 @@ Your existing `newt_memory.json` will be automatically upgraded with:
 
 ## Links
 
-- [GitHub Repository](https://github.com/yourusername/newt)
-- [Documentation](https://github.com/yourusername/newt/tree/main/docs)
-- [Issue Tracker](https://github.com/yourusername/newt/issues)
-- [Releases](https://github.com/yourusername/newt/releases)
+- [GitHub Repository](https://github.com/ZodiacDog/NEWT)
+- [Documentation](https://github.com/ZodiacDog/NEWT/tree/main/docs)
+- [Issue Tracker](https://github.com/ZodiacDog/NEWT/issues)
+- [Releases](https://github.com/ZodiacDog/NEWT/releases)
 
 ---
 

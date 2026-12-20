@@ -546,7 +546,7 @@ Join our open source community. We need:
 ## Contact Information
 
 **Project Website:** https://github.com/ZodiacDog/NEWT
-**Email:** ml.innovation.research.lab@gmail.com (be nice or ignored)  
+**Email:** ml.innovations.research.lab@gmail.com (be nice or ignored)  
 **GitHub:** ZodiacDog  
 **Twitter/X:** https://x.com/McKnight_the_1  
 

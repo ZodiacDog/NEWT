@@ -365,7 +365,7 @@ We especially welcome contributions in these areas:
 
 - **GitHub Discussions:** For general questions
 - **GitHub Issues:** For specific problems
-- **Email:** ml.innovation.research.lab@gmail.com [be nice or ignored]
+- **Email:** ml.innovations.research.lab@gmail.com [be nice or ignored]
 
 ---
 

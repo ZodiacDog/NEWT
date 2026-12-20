@@ -350,4 +350,4 @@ If you find NEWT useful, please consider giving it a star! ⭐
 *NEWT - Not just AI. A companion that truly learns.*
 
 
-Contact: ML Innovations Research Lab (Michael L. McKnight), Pheba, Mississippi — ml.innovation.research.lab@gmail.com
+Contact: ML Innovations Research Lab (Michael L. McKnight), Pheba, Mississippi — ml.innovations.research.lab@gmail.com

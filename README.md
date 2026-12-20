@@ -351,3 +351,7 @@ If you find NEWT useful, please consider giving it a star! ⭐
 
 
 Contact: ML Innovations Research Lab (Michael L. McKnight), Pheba, Mississippi — ml.innovations.research.lab@gmail.com
+
+---
+
+Created by **Michael L. McKnight (ML)**, ML Innovations Research Lab. Contributor: **Korg** (AI assistant, Grok Bot). See [AUTHORS.md](AUTHORS.md).

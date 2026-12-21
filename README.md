@@ -325,8 +325,8 @@ Inspired by the vision of AI that truly learns and grows with you.
 ## 📞 Support
 
 Having trouble? Check out:
-1. [Documentation](docs/)
-2. [FAQ](docs/FAQ.md)
+1. [Documentation](DOCUMENTATION_INDEX.md)
+2. [Project proposal](PROPOSAL.md)
 3. [GitHub Issues](https://github.com/ZodiacDog/NEWT/issues)
 
 ---
